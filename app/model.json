@@ -255,7 +255,7 @@
                         "icon": "fa-calendar-alt",
                         "url": "/location/:locationKey/activity",
                         "form": {
-                            "form": "ActivityForm",
+                            "page": "activitydetailpage",
                             "defaultKey": "activityKey"
                         }
                     }
@@ -281,7 +281,7 @@
                         "icon": "fa-user",
                         "url": "/activity/:activityKey/friend",
                         "form": {
-                            "form": "FriendForm",
+                            "page": "frienddetailpage",
                             "defaultKey": "friendKey"
                         }
                     }
@@ -426,7 +426,7 @@
                         "title": "Activities of this Friend",
                         "url": "/friend/:friendKey/activity",
                         "form": {
-                            "form": "ActivityForm",
+                            "page": "activitydetailpage",
                             "defaultKey": "activityKey"
                         }, 
                         "search": true
